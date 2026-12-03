@@ -1,0 +1,50 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.crnn/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model training checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Keep the final selected model checkpoint
+!model/checkpoints/finetuned_6000_crnn.pth
+
+# Dataset files
+data/
+dataset/
+datasets/
+test_data/
+*.csv
+
+# Keep evaluation results
+!evaluation/results/
+!evaluation/results/*.csv
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
